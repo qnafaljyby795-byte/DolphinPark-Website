@@ -1,8 +1,8 @@
-import { NextResponse } from "next/server";
+﻿import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { getDb } from "@/lib/db";
 import { getAdminSession, logActivity } from "@/lib/admin-guard";
-import { uploadToImageKit, deleteFromImageKit } from "@/lib/imagekit";
+import { uploadToImageKit, deleteFromImageKit } from "@/lib/blob";
 
 const HERO_FOLDER = "/dolphinpark/hero";
 const MAX_BYTES = 25 * 1024 * 1024;
@@ -100,3 +100,4 @@ export async function DELETE(req: Request) {
   revalidatePath("/");
   return NextResponse.json({ ok: true });
 }
+

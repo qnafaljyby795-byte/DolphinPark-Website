@@ -1,8 +1,8 @@
-import { NextResponse } from "next/server";
+﻿import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { getDb } from "@/lib/db";
 import { getAdminSession, logActivity } from "@/lib/admin-guard";
-import { uploadToImageKit, deleteFromImageKit, buildFolderPath } from "@/lib/imagekit";
+import { uploadToImageKit, deleteFromImageKit, buildFolderPath } from "@/lib/blob";
 
 const MAX_BYTES = 100 * 1024 * 1024;
 
@@ -73,3 +73,4 @@ export async function DELETE(req: Request) {
   revalidatePath("/gallery");
   return NextResponse.json({ ok: true });
 }
+

@@ -50,10 +50,10 @@ export function Footer({
   const displayTagline = tagline ?? "متعة البحر تبدأ من هنا.";
   const displayPhone = phone ?? siteConfig.contact.phone;
   const displayEmail = email ?? siteConfig.contact.email;
-  const devName = "محمد ابراهيم الديلمي";
+  const devName = "قناف العجيبي";
   const devMsg =
     "السلام عليكم، أعجبني موقع منتزه خليج الدولفين وأرغب بتصميم موقع احترافي لمشروعي، هل يمكننا التواصل؟";
-  const devHref = `https://wa.me/967776668662?text=${encodeURIComponent(devMsg)}`;
+  const devHref = `https://wa.me/967772221534?text=${encodeURIComponent(devMsg)}`;
   return (
     <footer className="footer">
       <Waves className="footerWave" fill="#032650" flip />

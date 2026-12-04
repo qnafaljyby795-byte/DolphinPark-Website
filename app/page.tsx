@@ -14,7 +14,6 @@ import { Card } from "@/components/ui/Card";
 import { BookingCTA } from "@/components/BookingCTA";
 import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { IconByKey } from "@/components/IconByKey";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { getSettings } from "@/lib/site-content";
 import { parseList, parseConfig, ik } from "@/lib/content";
@@ -129,7 +128,6 @@ export default async function Home() {
 
   return (
     <main>
-      <RealtimeRefresh tables={REALTIME_TABLES} />
       <SiteHeader />
       {hero ? (
         <section className="hero" id="home">

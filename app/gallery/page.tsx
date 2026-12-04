@@ -6,7 +6,6 @@ import { PageHero } from "@/components/PageHero";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { BookingCTA } from "@/components/BookingCTA";
 import { Waves } from "@/components/Waves";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { getPageCopy, getSeo } from "@/lib/page-content";
 
@@ -50,7 +49,6 @@ export default async function GalleryPage({
   ]);
   return (
     <main>
-      <RealtimeRefresh tables={["GalleryItem", "GalleryAlbum"]} />
       <SiteHeader />
       <PageHero
         eyebrow="معرض الصور والفيديو"

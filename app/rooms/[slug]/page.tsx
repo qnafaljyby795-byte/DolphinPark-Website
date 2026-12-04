@@ -10,7 +10,6 @@ import { RoomCard } from "@/components/RoomCard";
 import { Reveal } from "@/components/Reveal";
 import { Button } from "@/components/ui/Button";
 import { Waves } from "@/components/Waves";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { parseList, ik } from "@/lib/content";
 import { Users, BedDouble, Check, ArrowLeft, Sparkles } from "@/components/icons";
@@ -56,7 +55,6 @@ export default async function RoomDetailsPage({ params }: { params: Promise<{ sl
 
   return (
     <main>
-      <RealtimeRefresh tables={["Room"]} />
       <SiteHeader />
       <PageHero eyebrow="الغرف والإقامات" title={room.name} text={room.shortDesc ?? ""} />
       <section className="section">

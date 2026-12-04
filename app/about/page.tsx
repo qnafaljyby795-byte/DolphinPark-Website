@@ -10,7 +10,6 @@ import { DolphinMotif } from "@/components/DolphinMotif";
 import { Reveal } from "@/components/Reveal";
 import { Waves } from "@/components/Waves";
 import { IconByKey } from "@/components/IconByKey";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { parseConfig, ik } from "@/lib/content";
 import { getPageCopy, getSeo } from "@/lib/page-content";
@@ -41,7 +40,6 @@ export default async function AboutPage() {
     aboutCfg.paragraphs && aboutCfg.paragraphs.length > 0 ? aboutCfg.paragraphs : [];
   return (
     <main>
-      <RealtimeRefresh tables={["Facility", "HomeSection"]} />
       <SiteHeader />
       <PageHero
         eyebrow="عن المنتزه"

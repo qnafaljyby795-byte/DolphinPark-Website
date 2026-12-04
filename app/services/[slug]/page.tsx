@@ -10,7 +10,6 @@ import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/Reveal";
 import { Button } from "@/components/ui/Button";
 import { Waves } from "@/components/Waves";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { IconByKey } from "@/components/IconByKey";
 import { getDb } from "@/lib/db";
 import { parseList, ik } from "@/lib/content";
@@ -57,7 +56,6 @@ export default async function ServiceDetailsPage({ params }: { params: Promise<{
 
   return (
     <main>
-      <RealtimeRefresh tables={["Service"]} />
       <SiteHeader />
       <PageHero eyebrow="الخدمات والأقسام" title={service.name} text={service.desc ?? ""} />
       <section className="section">

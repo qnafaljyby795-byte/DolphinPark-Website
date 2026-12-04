@@ -5,7 +5,6 @@ import { PageHero } from "@/components/PageHero";
 import { RoomCard } from "@/components/RoomCard";
 import { BookingCTA } from "@/components/BookingCTA";
 import { Waves } from "@/components/Waves";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { parseList } from "@/lib/content";
 import { getPageCopy, getSeo } from "@/lib/page-content";
@@ -50,7 +49,6 @@ export default async function RoomsPage({
   ]);
   return (
     <main>
-      <RealtimeRefresh tables={["Room"]} />
       <SiteHeader />
       <PageHero
         eyebrow="الغرف والإقامات"

@@ -10,7 +10,6 @@ import { Reveal } from "@/components/Reveal";
 import { Waves } from "@/components/Waves";
 import { IconByKey } from "@/components/IconByKey";
 import { ArrowLeft } from "@/components/icons";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { getPageCopy, getSeo } from "@/lib/page-content";
 
@@ -39,7 +38,6 @@ export default async function ServicesPage() {
   ]);
   return (
     <main>
-      <RealtimeRefresh tables={["Service"]} />
       <SiteHeader />
       <PageHero
         eyebrow="الخدمات والأقسام"

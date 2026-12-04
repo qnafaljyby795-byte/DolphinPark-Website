@@ -8,7 +8,6 @@ import { Reveal } from "@/components/Reveal";
 import { Waves } from "@/components/Waves";
 import { ArrowLeft } from "@/components/icons";
 import { IconByKey } from "@/components/IconByKey";
-import { RealtimeRefresh } from "@/components/RealtimeRefresh";
 import { getDb } from "@/lib/db";
 import { getPageCopy, getSeo } from "@/lib/page-content";
 
@@ -37,7 +36,6 @@ export default async function OffersPage() {
   ]);
   return (
     <main>
-      <RealtimeRefresh tables={["Offer"]} />
       <SiteHeader />
       <PageHero
         eyebrow="العروض والخصومات"
