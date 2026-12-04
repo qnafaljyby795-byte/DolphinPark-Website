@@ -15,17 +15,19 @@ if (!shouldSeedAdmin) {
 
 const U = "https://images.unsplash.com";
 
+const seedUsername = (process.env.ADMIN_SEED_USERNAME || "admin").trim() || "admin";
 if (shouldSeedAdmin) {
   await db.adminUser.upsert({
-    where: { username: "admin" },
-    update: { name: "مدير النظام", role: "superadmin" },
+    where: { username: seedUsername },
+    update: { name: "مدير النظام", role: "superadmin", passwordHash: await bcrypt.hash(seedPassword, 12) },
     create: {
-      username: "admin",
+      username: seedUsername,
       passwordHash: await bcrypt.hash(seedPassword, 12),
       name: "مدير النظام",
       role: "superadmin",
     },
   });
+  console.log("Admin user seeded/updated: " + seedUsername);
 }
 
 const rooms = [
