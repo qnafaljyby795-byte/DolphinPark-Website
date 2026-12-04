@@ -8,9 +8,9 @@ const mod =
 const db = new mod.PrismaClient();
 
 const seedPassword = process.env.ADMIN_SEED_PASSWORD;
-const shouldSeedAdmin = !!(seedPassword && seedPassword.length >= 8);
+const shouldSeedAdmin = !!(seedPassword && seedPassword.length >= 6);
 if (!shouldSeedAdmin) {
-  console.log("ADMIN_SEED_PASSWORD missing/short; skipping admin seed and continuing.");
+  console.log("ADMIN_SEED_PASSWORD missing/short (min 6); skipping admin seed and continuing.");
 }
 
 const U = "https://images.unsplash.com";
