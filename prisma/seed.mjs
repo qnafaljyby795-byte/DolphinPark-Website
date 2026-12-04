@@ -8,22 +8,25 @@ const mod =
 const db = new mod.PrismaClient();
 
 const seedPassword = process.env.ADMIN_SEED_PASSWORD;
-if (!seedPassword || seedPassword.length < 8) {
-  throw new Error("ADMIN_SEED_PASSWORD must be set (min 8 chars)");
+const shouldSeedAdmin = !!(seedPassword && seedPassword.length >= 8);
+if (!shouldSeedAdmin) {
+  console.log("ADMIN_SEED_PASSWORD missing/short; skipping admin seed and continuing.");
 }
 
 const U = "https://images.unsplash.com";
 
-await db.adminUser.upsert({
-  where: { username: "admin" },
-  update: { name: "مدير النظام", role: "superadmin" },
-  create: {
-    username: "admin",
-    passwordHash: await bcrypt.hash(seedPassword, 12),
-    name: "مدير النظام",
-    role: "superadmin",
-  },
-});
+if (shouldSeedAdmin) {
+  await db.adminUser.upsert({
+    where: { username: "admin" },
+    update: { name: "مدير النظام", role: "superadmin" },
+    create: {
+      username: "admin",
+      passwordHash: await bcrypt.hash(seedPassword, 12),
+      name: "مدير النظام",
+      role: "superadmin",
+    },
+  });
+}
 
 const rooms = [
   {
