@@ -290,7 +290,7 @@ const settings = {
   "map.hours": "يومياً من 8:00 صباحاً حتى 12:00 منتصف الليل",
   "contact.phone": "+967 777 777 777",
   "contact.email": "info@dolphinpark-ye.com",
-  "social.whatsapp": "https://wa.me/967777777777",
+  "social.whatsapp": "https://wa.me/967722215347",
   "social.instagram": "https://instagram.com/dolphinpark.ye",
   "social.facebook": "https://facebook.com/dolphinpark.ye",
   "social.youtube": "https://youtube.com/@dolphinpark.ye",

@@ -14,7 +14,7 @@ export const siteConfig = {
     email: "info@dolphinpark.example",
   },
   social: {
-    whatsapp: "https://wa.me/967777777777",
+    whatsapp: "https://wa.me/967722215347",
     instagram: "https://instagram.com/dolphinpark.example",
     facebook: "https://facebook.com/dolphinpark.example",
     youtube: "https://youtube.com/@dolphinpark.example",
