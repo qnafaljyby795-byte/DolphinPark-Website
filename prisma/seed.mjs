@@ -1,6 +1,6 @@
 ﻿import bcrypt from "bcryptjs";
 
-const provider = process.env.DB_PROVIDER === "postgres" ? "postgres" : "sqlserver";
+const provider = process.env.DB_PROVIDER === "sqlserver" ? "sqlserver" : "postgres";
 const mod =
   provider === "postgres"
     ? await import("../generated/prisma-postgres/index.js")
